@@ -17,6 +17,8 @@ jobs:
     name: 'Test'
     needs: Prepare
     uses: Ultimaker/embedded-workflows/.github/workflows/shellcheck.yml@main
+    with:
+      CHECKOUT_SUBMODULES: false  # No checked scripts are in the linux submodule
     secrets: inherit
          
   Build:
